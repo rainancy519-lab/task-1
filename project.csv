@@ -1,0 +1,201 @@
+"projectid","projectname","startdate","enddate","budget","clientname","status","description"
+1,"Website Redesign","2023-01-10","2023-04-15",NULL,"Acme Corp","Completed","Redesign of the corporate website for better UX."
+2,"Mobile App Development","2023-03-01","2023-09-30","120000.00",NULL,NULL,"Development of a cross-platform mobile app."
+3,"ERP Implementation","2022-11-15","2023-06-20","250000.00","Global Industries","Completed",NULL
+4,"Cloud Migration","2023-02-20","2023-08-15","180000.00",NULL,"In Progress","Migration of existing IT infrastructure to cloud."
+5,"Digital Marketing Campaign","2023-05-01","2023-07-31",NULL,"Bright Marketing","Pending",NULL
+6,"Data Analytics Setup","2023-04-10","2023-10-20","90000.00","DataCorp",NULL,"Setting up a new data analytics pipeline."
+7,"Security Audit","2023-01-15","2023-02-28",NULL,NULL,"Completed","Conducting security audit of internal systems."
+8,"CRM Integration","2023-03-25","2023-09-10","110000.00","ClientConnect","In Progress",NULL
+9,"E-commerce Platform","2022-12-01","2023-06-30",NULL,"ShopEase","Completed","Building a new e-commerce platform with payment gateway."
+10,"AI Chatbot Development","2023-06-01","2023-12-15","95000.00",NULL,"Pending",NULL
+11,"Network Upgrade","2023-02-05","2023-04-25",NULL,"NetWorks Inc","Completed","Upgrading network infrastructure and hardware."
+12,"Inventory Management System","2023-03-10","2023-08-30","75000.00",NULL,NULL,"Developing an automated inventory management system."
+13,"Marketing Website","2023-01-20","2023-05-10",NULL,"Creative Minds","Completed",NULL
+14,"Blockchain Proof of Concept","2023-04-15","2023-09-30","130000.00",NULL,"In Progress","Developing a blockchain proof of concept for transactions."
+15,"Mobile Game App","2023-05-20","2023-11-30",NULL,"FunGames","Pending",NULL
+16,"Internal Portal Upgrade","2023-02-10","2023-06-15","60000.00",NULL,"Completed","Upgrade and redesign of internal employee portal."
+17,"SEO Optimization","2023-03-01","2023-05-31",NULL,"Bright Marketing","Completed",NULL
+18,"Customer Feedback System","2023-04-05","2023-09-15","50000.00",NULL,"In Progress","Implementation of customer feedback and survey system."
+19,"IoT Device Integration","2023-01-25","2023-07-10",NULL,"SmartHome Inc","Completed",NULL
+20,"HR Portal Development","2023-06-10","2023-12-31","85000.00",NULL,"Pending","Development of a new HR portal with leave management."
+21,"Website Optimization","2023-02-15","2023-06-20",NULL,"OptiWeb","Completed","Optimizing website speed and SEO."
+22,"Mobile App Redesign","2023-03-10","2023-08-30","95000.00",NULL,"In Progress",NULL
+23,"Cloud Backup Solution","2023-01-25","2023-04-15",NULL,"SafeCloud","Completed","Implement cloud backup for critical data."
+24,"Social Media Campaign","2023-04-01","2023-07-31","30000.00",NULL,"Pending","Run social media marketing campaigns."
+25,"ERP Upgrade","2023-02-05","2023-09-10",NULL,"Global Industries","In Progress",NULL
+26,"AI Chatbot Enhancement","2023-03-20","2023-12-15","85000.00",NULL,"Pending","Improve AI chatbot responses and NLP."
+27,"Internal Audit","2023-01-10","2023-03-05",NULL,"CorpAudit","Completed",NULL
+28,"Customer Portal Revamp","2023-02-28","2023-08-10","75000.00",NULL,"In Progress","Redesigning the customer portal for better UX."
+29,"IoT Integration","2023-03-15","2023-09-30",NULL,"SmartHome Inc","Completed",NULL
+30,"Marketing Automation","2023-04-10","2023-10-15","65000.00",NULL,"In Progress","Automating marketing workflows."
+31,"Data Warehouse Setup","2023-01-20","2023-07-31",NULL,"DataCorp","Completed","Implementing data warehouse and ETL pipelines."
+32,"Network Security Upgrade","2023-02-05","2023-05-25","50000.00",NULL,"Completed","Upgrading firewall and network security systems."
+33,"Mobile Game Update","2023-03-10","2023-09-20",NULL,"FunGames","Pending",NULL
+34,"E-commerce SEO","2023-04-15","2023-08-31","35000.00",NULL,"In Progress","SEO for e-commerce platform."
+35,"Blockchain Audit","2023-01-30","2023-06-15",NULL,"FinTech Labs","Completed",NULL
+36,"HR System Upgrade","2023-02-10","2023-07-20","80000.00",NULL,"In Progress","Upgrade HR system and payroll modules."
+37,"Customer Survey","2023-03-05","2023-05-30",NULL,"ServicePro","Completed",NULL
+38,"Cloud Cost Optimization","2023-04-01","2023-09-15","45000.00",NULL,"In Progress","Optimize cloud infrastructure costs."
+39,"Website Content Revamp","2023-01-25","2023-06-10",NULL,"Creative Minds","Completed","Revamping website content and copy."
+40,"Data Analytics Dashboard","2023-02-15","2023-08-30","90000.00",NULL,"In Progress","Developing analytics dashboard for management."
+41,"Mobile App QA Testing","2023-03-20","2023-09-10",NULL,"Tech Solutions","Pending",NULL
+42,"Email Campaign","2023-04-10","2023-06-20","25000.00",NULL,"Completed","Run email campaigns for lead generation."
+43,"Server Migration","2023-01-15","2023-05-30",NULL,"NetWorks Inc","Completed",NULL
+44,"Payment Gateway Integration","2023-02-25","2023-08-15","75000.00",NULL,"In Progress","Integrate secure payment gateway."
+45,"AI Model Training","2023-03-05","2023-09-25",NULL,"SmartBots","Pending",NULL
+46,"Internal Chat System","2023-04-01","2023-10-10","60000.00",NULL,"In Progress","Develop internal chat and collaboration tool."
+47,"SEO Audit","2023-01-20","2023-04-15",NULL,"Bright Marketing","Completed",NULL
+48,"IoT Dashboard","2023-02-10","2023-08-20","85000.00",NULL,"In Progress","Develop IoT dashboard for device monitoring."
+49,"CRM Optimization","2023-03-15","2023-09-30",NULL,"ClientConnect","Pending",NULL
+50,"Website Security Patch","2023-04-05","2023-07-15","40000.00",NULL,"Completed","Apply latest security patches to website."
+51,"Mobile App Push Notifications","2023-01-30","2023-06-10",NULL,"Tech Solutions","In Progress",NULL
+52,"Data Migration","2023-02-20","2023-09-01","120000.00",NULL,"Completed","Migrate legacy data to new system."
+53,"Employee Feedback System","2023-03-10","2023-07-20",NULL,"PeopleFirst","Pending",NULL
+54,"Cloud Storage Expansion","2023-04-15","2023-11-30","75000.00",NULL,"In Progress","Expand cloud storage capacity."
+55,"Marketing Analytics","2023-01-25","2023-06-15",NULL,"Bright Marketing","Completed",NULL
+56,"IoT Security Implementation","2023-02-15","2023-08-10","95000.00",NULL,"In Progress","Implement security protocols for IoT devices."
+57,"HR Chatbot","2023-03-05","2023-09-30",NULL,"PeopleFirst","Pending",NULL
+58,"Website Performance Optimization","2023-04-01","2023-08-31","60000.00",NULL,"Completed","Optimize website performance and loading times."
+59,"Mobile App Bug Fixes","2023-01-20","2023-05-15",NULL,"FunGames","Completed",NULL
+60,"ERP Module Development","2023-02-10","2023-09-25","140000.00",NULL,"In Progress","Develop new ERP modules for inventory and finance."
+61,"Cloud Security Audit","2023-03-15","2023-07-30",NULL,"SafeCloud","Completed",NULL
+62,"Customer Onboarding System","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Develop onboarding system for new clients."
+63,"Website Redesign Phase 2","2023-01-25","2023-06-30",NULL,"Creative Minds","Pending",NULL
+64,"AI Sentiment Analysis","2023-02-15","2023-08-20","95000.00",NULL,"In Progress","Implement AI sentiment analysis for customer feedback."
+65,"Inventory App Development","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+66,"Server Optimization","2023-04-01","2023-07-15","45000.00",NULL,"Completed","Optimize server performance for high traffic."
+67,"Social Media Analytics","2023-01-20","2023-05-30",NULL,"Bright Marketing","Completed",NULL
+68,"Blockchain Wallet","2023-02-10","2023-09-25","120000.00",NULL,"In Progress","Develop blockchain wallet prototype."
+69,"HR Analytics","2023-03-15","2023-08-31",NULL,"PeopleFirst","Pending",NULL
+70,"Website Accessibility Upgrade","2023-04-05","2023-10-10","50000.00",NULL,"In Progress","Make website compliant with accessibility standards."
+71,"Mobile App Analytics","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+72,"Data Security Compliance","2023-02-15","2023-08-15","95000.00",NULL,"In Progress","Ensure compliance with data security regulations."
+73,"Internal Dashboard","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+74,"Website Bug Fixes","2023-04-01","2023-07-25","40000.00",NULL,"Completed","Fix critical bugs reported by users."
+75,"Mobile App Feature Expansion","2023-01-20","2023-06-10",NULL,"FunGames","In Progress",NULL
+76,"ERP Training","2023-02-10","2023-07-15","30000.00",NULL,"Completed","Train employees on new ERP modules."
+77,"Cloud Monitoring Setup","2023-03-15","2023-08-20",NULL,"SafeCloud","Pending",NULL
+78,"Customer Loyalty Program","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Develop customer loyalty and reward program."
+79,"Website SEO Phase 2","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+80,"AI Recommendation System","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","Develop AI recommendation engine for e-commerce."
+81,"Inventory Dashboard","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+82,"Server Backup Automation","2023-04-01","2023-07-20","45000.00",NULL,"Completed","Automate server backup processes."
+83,"Social Media Content Plan","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+84,"Blockchain Contract Testing","2023-02-10","2023-08-30","120000.00",NULL,"In Progress","Test smart contracts for blockchain project."
+85,"HR Dashboard Upgrade","2023-03-15","2023-09-10",NULL,"PeopleFirst","Pending",NULL
+86,"Website Redesign Phase 3","2023-04-05","2023-10-31","50000.00",NULL,"In Progress","Final phase of website redesign."
+87,"Mobile App Security","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+88,"Data Governance Setup","2023-02-15","2023-08-31","95000.00",NULL,"In Progress","Implement data governance policies."
+89,"Internal Messaging App","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+90,"Website Performance Audit","2023-04-01","2023-07-25","40000.00",NULL,"Completed","Audit website performance metrics."
+91,"Mobile App Testing Phase 2","2023-01-20","2023-06-15",NULL,"FunGames","In Progress",NULL
+92,"ERP Reporting Module","2023-02-10","2023-09-20","30000.00",NULL,"Completed","Develop reporting module for ERP."
+93,"Cloud Load Balancing","2023-03-15","2023-08-31",NULL,"SafeCloud","Pending",NULL
+94,"Customer Retention System","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Develop system to retain high-value customers."
+95,"Website Accessibility Phase 2","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+96,"AI Fraud Detection","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","Implement AI-based fraud detection system."
+97,"Inventory Forecasting Tool","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+98,"Server Monitoring Automation","2023-04-01","2023-07-20","45000.00",NULL,"Completed","Automate server monitoring tasks."
+99,"Social Media Engagement","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+100,"Blockchain Integration","2023-02-10","2023-09-30","120000.00",NULL,"In Progress","Integrate blockchain into existing systems."
+101,"HR Leave Management System","2023-03-05","2023-09-15",NULL,"PeopleFirst","Pending",NULL
+102,"Website Redesign Phase 4","2023-04-10","2023-10-31","60000.00",NULL,"In Progress","Final improvements for website redesign."
+103,"Mobile App User Testing","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+104,"Data Encryption Implementation","2023-02-15","2023-08-15","90000.00",NULL,"In Progress","Implement encryption across databases."
+105,"Internal Knowledge Base","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+106,"Website UX Audit","2023-04-01","2023-07-25","45000.00",NULL,"Completed","Audit website user experience."
+107,"Mobile App Feature Testing","2023-01-20","2023-06-15",NULL,"FunGames","In Progress",NULL
+108,"ERP Module Upgrade","2023-02-10","2023-09-20","35000.00",NULL,"Completed","Upgrade ERP finance and inventory modules."
+109,"Cloud Security Enhancement","2023-03-15","2023-08-31",NULL,"SafeCloud","Pending",NULL
+110,"Customer Feedback Dashboard","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Dashboard to track customer feedback."
+111,"Website SEO Phase 3","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+112,"AI Recommendation Engine","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","Improve recommendation algorithms."
+113,"Inventory Tracking System","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+114,"Server Backup Optimization","2023-04-01","2023-07-20","40000.00",NULL,"Completed","Optimize backup schedules."
+115,"Social Media Campaign Phase 2","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+116,"Blockchain Wallet Upgrade","2023-02-10","2023-08-30","130000.00",NULL,"In Progress","Add new features to blockchain wallet."
+117,"HR Analytics Upgrade","2023-03-15","2023-09-10",NULL,"PeopleFirst","Pending",NULL
+118,"Website Redesign Phase 5","2023-04-05","2023-10-31","50000.00",NULL,"In Progress","Minor tweaks and bug fixes."
+119,"Mobile App Security Audit","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+120,"Data Governance Audit","2023-02-15","2023-08-31","90000.00",NULL,"In Progress","Audit compliance with data governance policies."
+121,"Internal Messaging App Upgrade","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+122,"Website Performance Tuning","2023-04-01","2023-07-25","45000.00",NULL,"Completed","Tune website performance metrics."
+123,"Mobile App Feature Update","2023-01-20","2023-06-15",NULL,"FunGames","In Progress",NULL
+124,"ERP Reporting Enhancement","2023-02-10","2023-09-20","30000.00",NULL,"Completed","Enhance ERP reporting capabilities."
+125,"Cloud Monitoring Upgrade","2023-03-15","2023-08-31",NULL,"SafeCloud","Pending",NULL
+126,"Customer Retention Program","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Enhance customer retention strategies."
+127,"Website Accessibility Phase 3","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+128,"AI Fraud Detection Upgrade","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","Upgrade AI fraud detection system."
+129,"Inventory Forecasting Enhancement","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+130,"Server Monitoring Upgrade","2023-04-01","2023-07-20","40000.00",NULL,"Completed","Upgrade server monitoring system."
+131,"Social Media Analytics Phase 2","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+132,"Blockchain Integration Phase 2","2023-02-10","2023-09-30","120000.00",NULL,"In Progress","Further integration of blockchain features."
+133,"HR Leave System Upgrade","2023-03-05","2023-09-15",NULL,"PeopleFirst","Pending",NULL
+134,"Website Optimization Phase 2","2023-04-10","2023-10-31","60000.00",NULL,"In Progress","Additional website optimizations."
+135,"Mobile App QA Phase 2","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+136,"Data Encryption Upgrade","2023-02-15","2023-08-15","90000.00",NULL,"In Progress","Upgrade encryption protocols."
+137,"Internal Knowledge Base Expansion","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+138,"Website UX Phase 2","2023-04-01","2023-07-25","45000.00",NULL,"Completed","Further improvements on UX."
+139,"Mobile App Feature Testing Phase 2","2023-01-20","2023-06-15",NULL,"FunGames","In Progress",NULL
+140,"ERP Module Upgrade Phase 2","2023-02-10","2023-09-20","35000.00",NULL,"Completed","ERP module improvements."
+141,"Cloud Security Enhancement Phase 2","2023-03-15","2023-08-31",NULL,"SafeCloud","Pending",NULL
+142,"Customer Feedback Dashboard Phase 2","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Enhance customer feedback dashboard."
+143,"Website SEO Phase 4","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+144,"AI Recommendation Engine Phase 2","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","Enhance recommendation engine."
+145,"Inventory Tracking System Phase 2","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+146,"Server Backup Optimization Phase 2","2023-04-01","2023-07-20","40000.00",NULL,"Completed","Further optimize backup tasks."
+147,"Social Media Campaign Phase 3","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+148,"Blockchain Wallet Upgrade Phase 2","2023-02-10","2023-08-30","130000.00",NULL,"In Progress","Additional wallet features."
+149,"HR Analytics Upgrade Phase 2","2023-03-15","2023-09-10",NULL,"PeopleFirst","Pending",NULL
+150,"Website Redesign Phase 6","2023-04-05","2023-10-31","50000.00",NULL,"In Progress","Final tweaks and bug fixes."
+151,"Mobile App Security Audit Phase 2","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+152,"Data Governance Audit Phase 2","2023-02-15","2023-08-31","90000.00",NULL,"In Progress","Audit data governance compliance."
+153,"Internal Messaging App Upgrade Phase 2","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+154,"Website Performance Tuning Phase 2","2023-04-01","2023-07-25","45000.00",NULL,"Completed","Optimize website performance."
+155,"Mobile App Feature Update Phase 2","2023-01-20","2023-06-15",NULL,"FunGames","In Progress",NULL
+156,"ERP Reporting Enhancement Phase 2","2023-02-10","2023-09-20","30000.00",NULL,"Completed","Enhance ERP reporting."
+157,"Cloud Monitoring Upgrade Phase 2","2023-03-15","2023-08-31",NULL,"SafeCloud","Pending",NULL
+158,"Customer Retention Program Phase 2","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Improve retention strategies."
+159,"Website Accessibility Phase 4","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+160,"AI Fraud Detection Upgrade Phase 2","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","Enhance AI fraud detection."
+161,"Inventory Forecasting Enhancement Phase 2","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+162,"Server Monitoring Upgrade Phase 2","2023-04-01","2023-07-20","40000.00",NULL,"Completed","Upgrade monitoring."
+163,"Social Media Analytics Phase 3","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+164,"Blockchain Integration Phase 3","2023-02-10","2023-09-30","120000.00",NULL,"In Progress","Blockchain integration continued."
+165,"HR Leave System Upgrade Phase 2","2023-03-05","2023-09-15",NULL,"PeopleFirst","Pending",NULL
+166,"Website Optimization Phase 3","2023-04-10","2023-10-31","60000.00",NULL,"In Progress","Further website optimization."
+167,"Mobile App QA Phase 3","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+168,"Data Encryption Upgrade Phase 2","2023-02-15","2023-08-15","90000.00",NULL,"In Progress","Encryption protocol improvements."
+169,"Internal Knowledge Base Expansion Phase 2","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+170,"Website UX Phase 3","2023-04-01","2023-07-25","45000.00",NULL,"Completed","UX improvements continue."
+171,"Mobile App Feature Testing Phase 3","2023-01-20","2023-06-15",NULL,"FunGames","In Progress",NULL
+172,"ERP Module Upgrade Phase 3","2023-02-10","2023-09-20","35000.00",NULL,"Completed","ERP modules upgraded."
+173,"Cloud Security Enhancement Phase 3","2023-03-15","2023-08-31",NULL,"SafeCloud","Pending",NULL
+174,"Customer Feedback Dashboard Phase 3","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Enhance feedback dashboard."
+175,"Website SEO Phase 5","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+176,"AI Recommendation Engine Phase 3","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","Recommendation engine improvement."
+177,"Inventory Tracking System Phase 3","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+178,"Server Backup Optimization Phase 3","2023-04-01","2023-07-20","40000.00",NULL,"Completed","Optimize backup process."
+179,"Social Media Campaign Phase 4","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+180,"Blockchain Wallet Upgrade Phase 3","2023-02-10","2023-08-30","130000.00",NULL,"In Progress","Wallet feature enhancements."
+181,"HR Analytics Upgrade Phase 3","2023-03-15","2023-09-10",NULL,"PeopleFirst","Pending",NULL
+182,"Website Redesign Phase 7","2023-04-05","2023-10-31","50000.00",NULL,"In Progress","Final redesign adjustments."
+183,"Mobile App Security Audit Phase 3","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+184,"Data Governance Audit Phase 3","2023-02-15","2023-08-31","90000.00",NULL,"In Progress","Governance audit continues."
+185,"Internal Messaging App Upgrade Phase 3","2023-03-10","2023-09-30",NULL,"CorpHub","Pending",NULL
+186,"Website Performance Tuning Phase 3","2023-04-01","2023-07-25","45000.00",NULL,"Completed","Website performance enhancements."
+187,"Mobile App Feature Update Phase 3","2023-01-20","2023-06-15",NULL,"FunGames","In Progress",NULL
+188,"ERP Reporting Enhancement Phase 3","2023-02-10","2023-09-20","30000.00",NULL,"Completed","ERP reporting enhancements."
+189,"Cloud Monitoring Upgrade Phase 3","2023-03-15","2023-08-31",NULL,"SafeCloud","Pending",NULL
+190,"Customer Retention Program Phase 3","2023-04-05","2023-10-10","70000.00",NULL,"In Progress","Customer retention improvements."
+191,"Website Accessibility Phase 5","2023-01-25","2023-06-30",NULL,"Creative Minds","Completed",NULL
+192,"AI Fraud Detection Upgrade Phase 3","2023-02-15","2023-09-15","85000.00",NULL,"In Progress","AI fraud detection updates."
+193,"Inventory Forecasting Enhancement Phase 3","2023-03-10","2023-09-30",NULL,"WarehousePro","Pending",NULL
+194,"Server Monitoring Upgrade Phase 3","2023-04-01","2023-07-20","40000.00",NULL,"Completed","Server monitoring improvements."
+195,"Social Media Analytics Phase 4","2023-01-20","2023-05-25",NULL,"Bright Marketing","Completed",NULL
+196,"Blockchain Integration Phase 4","2023-02-10","2023-09-30","120000.00",NULL,"In Progress","Blockchain integration ongoing."
+197,"HR Leave System Upgrade Phase 3","2023-03-05","2023-09-15",NULL,"PeopleFirst","Pending",NULL
+198,"Website Optimization Phase 4","2023-04-10","2023-10-31","60000.00",NULL,"In Progress","Website optimization continues."
+199,"Mobile App QA Phase 4","2023-01-25","2023-06-20",NULL,"Tech Solutions","Completed",NULL
+200,"Data Encryption Upgrade Phase 3","2023-02-15","2023-08-15","90000.00",NULL,"In Progress","Encryption improvements finalized."

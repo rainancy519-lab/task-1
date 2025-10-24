@@ -1,0 +1,235 @@
+"courseid","coursename","credits","duration","instructor","department","startdate","enddate"
+1,"Introduction to Programming",4,90,"Dr. Anjali Mehta","Computer Science","2023-01-10","2023-04-10"
+2,"Business Management Basics",3,60,"Prof. Rajiv Khanna","Management","2023-02-05","2023-05-05"
+3,"Advanced Physics",4,120,"Dr. Karan Patel","Physics",NULL,NULL
+4,"Graphic Design Fundamentals",2,45,NULL,"Design","2023-03-01","2023-05-01"
+5,"Database Systems",3,75,"Dr. Priya Rao","Computer Science","2023-01-15","2023-04-15"
+6,"Organic Chemistry",4,90,"Dr. Neha Sharma",NULL,"2023-02-01","2023-05-01"
+7,"Data Analytics",3,60,"Dr. Arjun Singh","Data Science",NULL,NULL
+8,"World History",2,50,"Prof. Sanjay Kapoor","Humanities","2023-04-10","2023-07-10"
+9,"Artificial Intelligence",4,100,NULL,"Computer Science","2023-05-01","2023-08-01"
+10,"Environmental Studies",3,60,"Dr. Meera Iyer",NULL,"2023-03-05","2023-06-05"
+11,"Financial Accounting",3,80,"Prof. Rakesh Bansal","Finance",NULL,NULL
+12,"Web Development",4,90,"Ms. Kavita Jain","Information Technology","2023-02-20","2023-05-20"
+13,"Psychology 101",2,45,"Dr. Amit Verma","Psychology","2023-01-25","2023-04-25"
+14,"Machine Learning",4,120,"Dr. Nikhil Gupta","Data Science",NULL,"2023-08-30"
+15,"Digital Marketing",3,60,NULL,"Marketing","2023-06-01","2023-09-01"
+16,"Cloud Computing",4,90,"Dr. Riya Sethi","Computer Science","2023-02-15","2023-05-15"
+17,"Microeconomics",3,75,"Prof. Harish Nair","Economics",NULL,"2023-06-01"
+18,"Sociology of Culture",2,60,"Dr. Ananya Bose","Sociology","2023-03-05","2023-06-05"
+19,"Software Engineering",4,120,NULL,"Computer Science","2023-01-20","2023-05-20"
+20,"Digital Logic Design",3,80,"Dr. Pankaj Thakur","Electronics","2023-04-01","2023-07-01"
+21,"Operations Management",3,70,"Prof. Leena Mehta",NULL,NULL,NULL
+22,"Network Security",4,100,"Dr. Ajay Kumar","Information Technology","2023-02-10","2023-05-10"
+23,"Art History",2,45,"Dr. Sneha Kapoor","Humanities","2023-03-15",NULL
+24,"Human Resource Management",3,60,NULL,"Management","2023-01-30","2023-04-30"
+25,"Ethical Hacking",4,90,"Dr. Ravi Chauhan","Cybersecurity",NULL,NULL
+26,"Machine Vision",4,100,"Dr. Rachna Malhotra","Data Science","2023-03-01","2023-06-01"
+27,"Linear Algebra",3,75,"Prof. Deepak Taneja","Mathematics",NULL,"2023-07-10"
+28,"Cloud Architecture",3,60,"Dr. Sunita Yadav","Computer Science","2023-02-20","2023-05-20"
+29,"Cyber Law",2,45,NULL,"Law","2023-03-25","2023-06-25"
+30,"Software Testing",3,60,"Dr. Meenal Raut","Information Technology","2023-04-10","2023-07-10"
+31,"Robotics Engineering",4,120,"Dr. Aditya Jain","Mechanical",NULL,NULL
+32,"Corporate Finance",3,80,"Prof. Nidhi Joshi","Finance","2023-02-05","2023-05-05"
+33,"Digital Photography",2,45,"Ms. Ayesha Khan",NULL,"2023-03-10","2023-06-10"
+34,"Deep Learning",4,100,"Dr. Tanmay Rao","Artificial Intelligence",NULL,"2023-08-15"
+35,"Quantum Mechanics",4,120,"Dr. Alok Chatterjee","Physics","2023-01-25","2023-05-25"
+36,"Data Visualization",3,60,NULL,"Data Science","2023-02-10",NULL
+37,"Supply Chain Logistics",3,75,"Prof. Manish Bhatt","Operations","2023-03-15","2023-06-15"
+38,"Econometrics",4,100,"Dr. Smita Agarwal","Economics",NULL,NULL
+39,"Creative Writing",2,45,"Dr. Ritu Menon","English","2023-04-01","2023-07-01"
+40,"Mobile Application Development",4,90,"Dr. Sanjeev Gupta","Computer Science","2023-05-10","2023-08-10"
+41,"Artificial Neural Networks",4,120,NULL,"Artificial Intelligence",NULL,NULL
+42,"Environmental Economics",3,75,"Prof. Reena Deshmukh",NULL,"2023-06-01","2023-09-01"
+43,"Animation and VFX",3,60,"Mr. Rohit Pawar","Design","2023-03-20","2023-06-20"
+44,"Applied Statistics",3,80,"Dr. Kamal Sharma","Mathematics","2023-01-10","2023-04-10"
+45,"Blockchain Technology",4,100,"Dr. Vikas Patel","Computer Science",NULL,"2023-08-15"
+46,"Organizational Behavior",3,60,"Prof. Neha Arora","Management","2023-02-01","2023-05-01"
+47,"Public Speaking",2,45,"Dr. Reema Shah","Communication","2023-03-15",NULL
+48,"Thermodynamics",4,90,"Dr. Rajesh Gaur","Mechanical","2023-01-25","2023-04-25"
+49,"AI Ethics",3,60,"Dr. Aarav Verma","Artificial Intelligence",NULL,NULL
+50,"Financial Markets",3,75,"Prof. Kavita Bedi","Finance","2023-02-20","2023-05-20"
+51,"Media Studies",2,45,"Dr. Prashant Joshi","Mass Communication","2023-03-10","2023-06-10"
+52,"Cognitive Psychology",3,80,"Dr. Rohan Mahajan","Psychology","2023-01-15","2023-04-15"
+53,"Compiler Design",4,100,NULL,"Computer Science","2023-02-05",NULL
+54,"Structural Analysis",4,90,"Dr. Snehal Patil","Civil","2023-03-01","2023-06-01"
+55,"Retail Marketing",3,60,"Prof. Varun Nanda","Marketing",NULL,NULL
+56,"Database Administration",4,120,"Dr. Nisha Menon","Information Technology","2023-04-15","2023-07-15"
+57,"Philosophy of Science",2,45,NULL,"Philosophy","2023-02-10","2023-05-10"
+58,"International Trade",3,75,"Prof. Divya Kapoor","Economics","2023-03-20","2023-06-20"
+59,"Neural Computing",4,90,"Dr. Jatin Yadav","AI","2023-04-01",NULL
+60,"Cyber Forensics",3,80,"Dr. Mahesh Dutta","Cybersecurity",NULL,NULL
+61,"Software Project Management",3,75,"Prof. Alisha Pandey","Information Systems","2023-02-15","2023-05-15"
+62,"Artificial Intelligence Lab",1,30,NULL,"AI","2023-03-10","2023-06-10"
+63,"Advanced Databases",4,100,"Dr. Nishant Tiwari","Computer Science",NULL,NULL
+64,"Business Law",3,80,"Prof. Kavya Iyer","Law","2023-01-20","2023-04-20"
+65,"Urban Geography",2,45,"Dr. Rajni Chopra","Geography","2023-02-05","2023-05-05"
+66,"Modern Art",2,45,"Dr. Sneha Bhalla","Fine Arts","2023-03-01","2023-06-01"
+67,"Embedded Systems",4,100,"Dr. Anil Sharma","Electronics","2023-02-15",NULL
+68,"Public Administration",3,75,"Prof. Aarti Joshi","Political Science",NULL,NULL
+69,"Introduction to Astronomy",3,80,"Dr. Rajeev Menon","Physics","2023-01-10","2023-04-10"
+70,"Game Development",4,120,"Mr. Vinay Chauhan","Computer Science","2023-05-01","2023-08-01"
+71,"Data Mining",4,90,"Dr. Shruti Iyer","Data Science",NULL,NULL
+72,"Corporate Communication",3,60,"Prof. Reena Lobo","Communication","2023-02-10","2023-05-10"
+73,"Renewable Energy Systems",4,100,NULL,"Mechanical","2023-03-05","2023-06-05"
+74,"Bioinformatics",3,75,"Dr. Pooja Deshmukh","Biotechnology",NULL,"2023-07-05"
+75,"Digital Journalism",2,45,"Dr. Manav Ghosh","Mass Communication","2023-04-01","2023-07-01"
+76,"Probability and Statistics",3,80,"Dr. Aditya Rane","Mathematics",NULL,NULL
+77,"Marketing Analytics",3,75,"Prof. Kiran Rao","Marketing","2023-02-05","2023-05-05"
+78,"Parallel Computing",4,100,"Dr. Raghav Suri","Computer Science",NULL,"2023-08-10"
+79,"Industrial Psychology",3,70,"Dr. Shweta Arora","Psychology","2023-01-20","2023-04-20"
+80,"Sustainable Architecture",3,80,"Dr. Vivek Mehta","Architecture","2023-03-15",NULL
+81,"International Business",3,75,NULL,"Management","2023-02-10","2023-05-10"
+82,"Big Data Analytics",4,120,"Dr. Aayush Garg","Data Science","2023-01-25","2023-05-25"
+83,"Criminal Law",3,80,"Prof. Sanjana Desai","Law",NULL,NULL
+84,"Cultural Anthropology",2,45,"Dr. Kalyani Singh","Anthropology","2023-03-05","2023-06-05"
+85,"Strategic Management",3,75,"Prof. Deepa Chauhan","Business Administration","2023-04-01","2023-07-01"
+86,"Nanotechnology",4,100,"Dr. Pranav Bhatt","Physics",NULL,NULL
+87,"Software Architecture",4,120,"Dr. Garima Seth","Information Technology","2023-02-05","2023-06-05"
+88,"Marine Biology",3,75,"Dr. Akash Fernandes","Biology","2023-03-15","2023-06-15"
+89,"Human Anatomy",4,100,"Dr. Sanya Kapoor","Medical Science","2023-02-20",NULL
+90,"Web Design",3,60,"Mr. Hemant Khurana","Design","2023-04-10","2023-07-10"
+91,"Applied Linguistics",3,75,"Dr. Reema Dey","English",NULL,"2023-08-15"
+92,"Organizational Leadership",3,70,"Prof. Dev Malhotra","Management","2023-01-10","2023-04-10"
+93,"Database Security",4,100,"Dr. Gauri Naik","Cybersecurity","2023-02-15",NULL
+94,"Artificial Intelligence Applications",4,120,"Dr. Karan Singh","AI",NULL,NULL
+95,"E-commerce Technologies",3,75,"Prof. Nita Reddy","Information Systems","2023-03-05","2023-06-05"
+96,"Public Health Policy",3,60,"Dr. Manisha Jha","Public Health",NULL,NULL
+97,"Cloud Security",4,90,"Dr. Rohit Sinha","Cybersecurity","2023-02-25","2023-05-25"
+98,"Astrophysics",4,120,"Dr. Harsha Nair","Physics",NULL,NULL
+99,"Industrial Design",3,75,"Mr. Tushar Kale","Design","2023-04-01","2023-07-01"
+100,"Entrepreneurship",3,70,"Prof. Aditi Pillai","Business",NULL,NULL
+101,"Machine Learning Projects",4,120,"Dr. Rohan Ahuja","AI","2023-05-01","2023-08-01"
+102,"Genetic Engineering",4,100,"Dr. Seema Verma","Biotechnology",NULL,NULL
+103,"Film Studies",2,45,"Dr. Yash Dubey","Mass Communication","2023-03-10","2023-06-10"
+104,"Digital Illustration",2,45,"Ms. Jaya Patil","Fine Arts",NULL,"2023-09-01"
+105,"Game Programming",4,100,"Mr. Vikas Sharma","Computer Science","2023-02-05","2023-05-05"
+106,"Corporate Taxation",3,75,"Prof. Amit Bansal","Finance","2023-01-20",NULL
+107,"Renewable Materials",4,90,"Dr. Isha Malik","Environmental Science",NULL,NULL
+108,"Educational Psychology",3,80,"Dr. Varsha Menon","Psychology","2023-03-15","2023-06-15"
+109,"Compiler Construction",4,120,"Dr. Rajat Vora","Computer Science",NULL,"2023-08-01"
+110,"Corporate Ethics",3,60,"Prof. Divya Jain","Business","2023-04-01",NULL
+111,"Biomedical Engineering",4,100,"Dr. Suresh Iyer","Medical Engineering","2023-02-10","2023-05-10"
+112,"History of India",3,75,"Prof. Meenal Patel","History",NULL,"2023-07-05"
+113,"Software Deployment",3,60,"Dr. Ankit Roy","Information Technology","2023-03-05","2023-06-05"
+114,"Cognitive Science",4,100,"Dr. Kavya Shastri","Neuroscience",NULL,NULL
+115,"Renewable Technology",4,120,"Dr. Ankur Mehra","Mechanical","2023-01-25","2023-05-25"
+116,"UI/UX Design",3,75,"Ms. Mitali Joshi","Design","2023-03-01","2023-06-01"
+117,"Environmental Chemistry",3,80,NULL,"Chemistry","2023-02-10","2023-05-10"
+118,"Applied Machine Learning",4,120,"Dr. Rohit Bhatia","Data Science","2023-04-05",NULL
+119,"Legal Writing",2,45,"Prof. Sanjana Arora","Law",NULL,NULL
+120,"Corporate Strategy",3,75,"Prof. Deepak Rao","Management","2023-05-01","2023-08-01"
+121,"C++ Programming",3,75,"Dr. Karan Jain","Computer Science","2023-02-15","2023-05-15"
+122,"Product Management",3,60,"Prof. Shreya Khanna","Business",NULL,NULL
+123,"Human-Computer Interaction",4,100,"Dr. Pratik Shah","Information Systems","2023-03-05","2023-06-05"
+124,"Design Thinking",3,75,"Ms. Rhea Dutta","Innovation","2023-04-01","2023-07-01"
+125,"Computer Graphics",4,120,"Dr. Tarun Mahajan","Computer Science",NULL,NULL
+126,"Advanced Algorithms",4,100,"Dr. Arnav Taneja","Computer Science","2023-01-10","2023-04-10"
+127,"Political Philosophy",3,75,"Dr. Ira Chatterjee","Political Science",NULL,NULL
+128,"Microbiology",4,100,"Dr. Rachita Iyer","Biology","2023-02-25","2023-05-25"
+129,"Industrial Engineering",4,120,NULL,"Mechanical",NULL,NULL
+130,"E-Governance",3,70,"Prof. Abhay Sharma","Public Administration","2023-03-01","2023-06-01"
+131,"Cloud Infrastructure",4,100,"Dr. Manoj Thakur","Computer Science","2023-02-05",NULL
+132,"Sociology of Media",2,45,"Dr. Juhi Kapoor","Sociology","2023-03-15","2023-06-15"
+133,"Music Theory",2,45,"Prof. Tanya Bhardwaj","Fine Arts","2023-04-01","2023-07-01"
+134,"Database Optimization",4,100,"Dr. Abhishek Bedi","Information Technology",NULL,NULL
+135,"Public Policy",3,80,"Prof. Neelam Deshmukh","Political Science","2023-02-10","2023-05-10"
+136,"Environmental Management",3,75,"Dr. Priya Malhotra","Environment",NULL,"2023-07-20"
+137,"Neural Networks",4,120,"Dr. Aman Kapoor","AI","2023-03-25","2023-07-25"
+138,"Corporate Social Responsibility",3,75,"Prof. Rohini Raut","Business",NULL,NULL
+139,"Machine Translation",4,100,"Dr. Nitin Yadav","AI","2023-02-15","2023-05-15"
+140,"Fashion Design",3,60,"Ms. Jinal Patel","Design","2023-04-10",NULL
+141,"Digital Communication",3,80,"Prof. Arpita Jain","Electronics",NULL,NULL
+142,"Game Design",4,100,"Mr. Vikas Arora","Game Development","2023-01-25","2023-05-25"
+143,"Database Modeling",3,75,"Dr. Sanjay Iyer","Information Systems",NULL,"2023-07-01"
+144,"Molecular Biology",4,120,"Dr. Rina Ghosh","Biology","2023-02-10","2023-05-10"
+145,"Advanced Robotics",4,100,"Dr. Harshit Khanna","Mechanical","2023-03-01",NULL
+146,"Sustainable Energy",3,80,"Dr. Shraddha Vora","Environmental Science",NULL,NULL
+147,"Applied Mathematics",4,100,"Dr. Ashok Bhat","Mathematics","2023-02-15","2023-05-15"
+148,"Project Management",3,75,"Prof. Sneha Patel","Management",NULL,"2023-07-01"
+149,"Artificial Intelligence in Healthcare",4,120,"Dr. Ritesh Mahajan","AI","2023-04-01","2023-08-01"
+150,"Global Marketing",3,70,"Prof. Neha Joshi","Marketing","2023-02-05","2023-05-05"
+151,"Quantum Computing",4,120,"Dr. Aryan Gupta","Computer Science",NULL,NULL
+152,"Sustainable Design",3,80,"Dr. Tanisha Rao","Design","2023-03-20",NULL
+153,"Cognitive Robotics",4,100,"Dr. Aditya Mehta","AI",NULL,NULL
+154,"Neuropsychology",4,120,"Dr. Veena Ramesh","Neuroscience","2023-01-15","2023-05-15"
+155,"Public Finance",3,75,"Prof. Kunal Sharma","Economics",NULL,NULL
+156,"Computer Vision",4,100,"Dr. Harsh Vora","AI","2023-02-25","2023-05-25"
+157,"Forensic Science",3,80,"Dr. Kiran Shah","Criminology","2023-03-05","2023-06-05"
+158,"Urban Planning",3,75,"Prof. Jaya Menon","Architecture",NULL,NULL
+159,"Industrial Automation",4,100,"Dr. Aashish Malhotra","Mechanical","2023-04-01","2023-07-01"
+160,"Crisis Communication",2,45,"Dr. Payal Verma","Communication",NULL,NULL
+161,"Software Maintenance",3,75,"Dr. Keshav Bedi","Computer Science","2023-02-10",NULL
+162,"Climate Change Studies",3,80,"Dr. Rashmi Jain","Environmental Science","2023-03-01","2023-06-01"
+163,"Industrial Robotics",4,120,"Dr. Rohan Singh","Mechanical",NULL,NULL
+164,"Artificial Creativity",3,75,"Dr. Ishita Arora","AI","2023-04-10",NULL
+216,"Data Ethics",3,60,"Dr. Neelam Arora","Computer Science","2023-02-01","2023-05-01"
+217,"Web Design Fundamentals",3,75,"Mr. Harsh Meena","Information Technology","2023-03-15",NULL
+218,"Industrial Engineering",4,120,"Dr. Meera Khanna","Mechanical",NULL,NULL
+219,"Microbiology",3,80,"Dr. Ankit Joshi","Biotechnology","2023-04-10","2023-07-10"
+220,"Financial Reporting",3,75,"Prof. Tanya Sood","Finance",NULL,NULL
+221,"Artificial Intelligence in Robotics",4,100,"Dr. Devansh Iyer","AI","2023-05-01","2023-08-01"
+222,"Cyber Risk Management",3,60,NULL,"Cybersecurity","2023-02-15","2023-05-15"
+223,"Sustainable Energy Systems",4,90,"Dr. Nisha Jain","Electrical","2023-01-25",NULL
+224,"Bioinformatics",4,120,"Dr. Arvind Kumar","Biotechnology",NULL,"2023-07-20"
+225,"Applied Mechanics",4,100,"Dr. Rakesh Patel","Mechanical","2023-03-05","2023-06-05"
+226,"Digital Signal Processing",4,100,"Prof. Ritu Sharma","Electronics",NULL,NULL
+227,"Cultural Anthropology",3,75,"Dr. Payal Sen","Sociology","2023-02-10","2023-05-10"
+228,"E-Commerce Systems",3,80,"Dr. Rohit Ghosh","Information Systems","2023-03-01","2023-06-01"
+229,"Organic Chemistry",4,120,"Dr. Sneha Vyas","Chemistry",NULL,NULL
+230,"Game Development",4,100,"Mr. Aryan Dutta","Computer Science","2023-04-15","2023-07-15"
+231,"Public Administration",3,60,"Dr. Shalini Nair",NULL,"2023-02-05","2023-05-05"
+232,"Human Physiology",3,80,"Dr. Ajit Batra","Biology",NULL,"2023-06-10"
+233,"Cloud Database Systems",4,100,"Dr. Meenakshi Reddy","Information Technology","2023-03-20",NULL
+234,"Mobile Security",3,75,NULL,"Cybersecurity","2023-02-25","2023-05-25"
+235,"Strategic Marketing",3,80,"Prof. Anjali Verma","Marketing","2023-01-15","2023-04-15"
+236,"Big Data Systems",4,120,"Dr. Rajeev Yadav","Data Science",NULL,"2023-08-15"
+237,"Pharmaceutical Chemistry",4,90,"Dr. Nikhil Singh","Pharmacy","2023-02-05","2023-05-05"
+238,"Business Intelligence",3,60,"Prof. Meera Kaur","Management","2023-03-01",NULL
+239,"Structural Design",4,120,NULL,"Civil","2023-04-10","2023-07-10"
+240,"Genetic Engineering",4,100,"Dr. Leena Kapoor","Biotechnology","2023-01-25",NULL
+241,"Nano Materials",4,100,"Dr. Aman Tripathi","Physics",NULL,"2023-08-01"
+242,"Molecular Biology",4,120,"Dr. Manisha Raut","Biology","2023-02-10","2023-05-10"
+243,"Data Security Fundamentals",3,75,"Dr. Rahul Shah","Cybersecurity","2023-03-20",NULL
+244,"C++ Programming",3,75,"Prof. Rishabh Goel","Computer Science",NULL,NULL
+245,"IoT Systems",4,100,"Dr. Komal Agarwal","Electronics","2023-04-05","2023-07-05"
+246,"Public Relations",2,45,"Prof. Tanvi Arora","Communication",NULL,NULL
+247,"Managerial Economics",3,60,"Dr. Aditi Jain","Economics","2023-02-15","2023-05-15"
+248,"AI in Healthcare",4,120,"Dr. Vikram Bansal","Artificial Intelligence","2023-03-01","2023-06-01"
+249,"Thermal Engineering",4,90,NULL,"Mechanical","2023-01-20","2023-04-20"
+250,"Digital Marketing Analytics",3,75,"Prof. Rina Singh","Marketing",NULL,NULL
+251,"Environmental Science",3,80,"Dr. Karan Mehta","Earth Science","2023-02-10","2023-05-10"
+252,"Sustainable Architecture",4,120,"Dr. Priyanka Desai","Architecture",NULL,NULL
+253,"Data Communication Networks",4,100,"Dr. Amit Kapoor","Computer Networks","2023-03-15","2023-06-15"
+254,"Marketing Management",3,75,"Prof. Pooja Vora","Business Administration","2023-01-30",NULL
+255,"Digital Circuits",4,90,NULL,"Electronics","2023-02-25","2023-05-25"
+256,"Advanced Python Programming",4,100,"Dr. Suraj Nanda","Computer Science",NULL,"2023-07-15"
+257,"AI for Business",3,75,"Dr. Neha Bhatia","Artificial Intelligence","2023-03-05","2023-06-05"
+258,"Advanced Microeconomics",4,100,"Prof. Mohit Sinha","Economics",NULL,NULL
+259,"Ethics in Technology",2,45,"Dr. Divya Kapoor","Philosophy","2023-01-10","2023-04-10"
+260,"Database Management",4,120,"Dr. Ramesh Pillai","Information Systems","2023-02-01","2023-05-01"
+261,"Industrial Robotics",4,120,"Dr. Tanya Khurana","Mechanical",NULL,"2023-08-10"
+262,"Renewable Energy",4,100,NULL,"Electrical","2023-03-15",NULL
+263,"Microprocessor Systems",4,100,"Prof. Ishaan Rathod","Electronics","2023-02-25","2023-05-25"
+264,"AI Research Methods",3,80,"Dr. Ayesha Jain","AI",NULL,NULL
+265,"Digital Humanities",3,75,"Dr. Suresh Rao","Humanities","2023-04-01","2023-07-01"
+266,"Web Application Security",3,75,"Mr. Anurag Tiwari","Cybersecurity","2023-02-10",NULL
+267,"Corporate Communication",2,45,"Prof. Kirti Naik","Mass Communication","2023-03-10","2023-06-10"
+268,"Advanced Machine Learning",4,120,"Dr. Ishita Verma","Data Science","2023-01-25",NULL
+269,"Database Optimization",3,80,"Dr. Gaurav Patel","Computer Science","2023-02-15","2023-05-15"
+270,"Quantum Computing",4,100,NULL,"Computer Science",NULL,NULL
+271,"Operations Research",3,75,"Dr. Kavya Rao","Management","2023-03-01","2023-06-01"
+272,"Digital Electronics",4,90,"Dr. Deepesh Kumar","Electronics",NULL,"2023-07-10"
+273,"Climate Change Studies",3,60,"Dr. Shweta Sinha","Environmental Science","2023-02-05","2023-05-05"
+274,"Data Wrangling",3,75,"Dr. Parth Mehta","Data Science","2023-03-15",NULL
+275,"Artificial Intelligence Tools",4,120,"Dr. Megha Singh","AI",NULL,"2023-08-01"
+276,"User Experience Design",3,75,"Prof. Radhika Jain","Design","2023-02-10","2023-05-10"
+277,"Power Systems",4,120,"Dr. Vivek Kumar","Electrical",NULL,NULL
+278,"Digital Transformation",3,80,"Prof. Seema Nair","Business","2023-03-01","2023-06-01"
+279,"AI-Driven Analytics",4,100,NULL,"Data Science","2023-02-25",NULL
+280,"Sociolinguistics",3,60,"Dr. Jaya Banerjee","Linguistics","2023-01-20","2023-04-20"
+281,"Cloud Infrastructure",4,100,"Dr. Nirmal Das","Information Technology","2023-03-10","2023-06-10"
+282,"Entrepreneurship Development",3,75,"Prof. Amrita Pillai","Business",NULL,NULL
+283,"Biostatistics",3,80,"Dr. Vishal Khanna","Biology","2023-02-05","2023-05-05"
+284,"Digital Forensics",4,100,"Dr. Monica Reddy","Cybersecurity","2023-03-20",NULL
+285,"Sustainable Business Practices",3,75,"Dr. Pooja Sen",NULL,"2023-02-15","2023-05-15"
